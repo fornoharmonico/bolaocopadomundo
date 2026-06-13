@@ -1,0 +1,16 @@
+# Configuração do Netlify para o Bolão do Refúgio
+# Esse arquivo otimiza o build e o redirecionamento de rotas SPA no Netlify
+
+[build]
+  # Comando para construir os arquivos estáticos de produção
+  command = "npm run build"
+  
+  # Diretório onde o Vite gera o build de produção (para servir como arquivos estáticos)
+  publish = "dist"
+
+# Configuração de redirecionamento para Single Page Applications (SPA)
+# Garante que qualquer rota acessada diretamente seja resolvida pelo index.html sem retornar 404
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

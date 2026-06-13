@@ -1,0 +1,6 @@
+{
+  "name": "Bolão Brasil x Marrocos",
+  "description": "Participe do bolão Brasil x Marrocos registrando seus palpites e acompanhando os resultados em tempo real!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
